@@ -41,6 +41,12 @@
     - [Problema attuale](#problema-attuale-6)
     - [Segreto](#segreto-6)
     - [Quick Reference](#quick-reference-6)
+  - [Selene - Elfa](#selene---elfa)
+    - [Descrizione](#descrizione-7)
+    - [Hooks](#hooks-7)
+    - [Problema attuale](#problema-attuale-7)
+    - [Segreto](#segreto-7)
+    - [Quick Reference](#quick-reference-7)
 
 
 # Personaggi
@@ -254,3 +260,33 @@ _Il lavoro gli serve per mantenere la sua famiglia, in particolare per pagare le
 | 3 parole                    | Modo di parlare    | Si ricorda per                                             |
 | --------------------------- | ------------------ | ---------------------------------------------------------- |
 | Guardia, Diligente, Portale | Sicuro e assertivo | Essere estremamente diligente ed impossibile da convincere |
+
+## Selene - Elfa
+
+### Descrizione
+
+| Obbiettivi                                                         | Come li raggiunge                                                                                  |
+| ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------- |
+| Vincere la guerra contro "I rossi" e crescere suo figlio, Kalimdor | Guidando sul campo di battaglia l'esercito della nazione e insegnando al figlio l'arte della spada |
+
+### Hooks
+
+| Dettagli                                                                                         | Modo di parlare      |
+| ------------------------------------------------------------------------------------------------ | -------------------- |
+| Donna bellissima, con occhi azzurri, capelli mori e lisci, quasi troppo perfetta per essere vera | Dolce e rassicurante |
+
+### Problema attuale
+
+| Chi/Cosa riguarda | Come prova a risolverlo                               |
+| ----------------- | ----------------------------------------------------- |
+| I Rossi           | Allenandosi al combattimento e addestrando le reclute |
+
+### Segreto
+
+_Troppo perfetta per avere segreti_
+
+### Quick Reference
+
+| 3 parole                 | Modo di parlare      | Si ricorda per                                    |
+| ------------------------ | -------------------- | ------------------------------------------------- |
+| Bellissima, madre, dolce | Dolce e rassicurante | Essere estremamente bella e far sentire al sicuro |
