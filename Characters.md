@@ -261,7 +261,7 @@ _Il lavoro gli serve per mantenere la sua famiglia, in particolare per pagare le
 | --------------------------- | ------------------ | ---------------------------------------------------------- |
 | Guardia, Diligente, Portale | Sicuro e assertivo | Essere estremamente diligente ed impossibile da convincere |
 
-## Selene - Elfa
+## [Selene](./imgs/characters/Selene.png) - Elfa
 
 ### Descrizione
 
