@@ -2,7 +2,9 @@
 
 # [Connections](./Connections.md)
 
-# [Introduzioni](./Introduzioni/)
+# [Luoghi](./Locations.md)
+
+# [Introduzioni](./Introductions.md)
 
 # Redentia
 
@@ -10,6 +12,7 @@
 
 - [Characters](#characters)
 - [Connections](#connections)
+- [Luoghi](#luoghi)
 - [Introduzioni](#introduzioni)
 - [Redentia](#redentia)
   - [Indice](#indice)

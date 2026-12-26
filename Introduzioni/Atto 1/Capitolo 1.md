@@ -1,6 +1,6 @@
 # Capitolo 1
 
-## Il bene
+## Il buono, la profezia e il cattivo
 
 Nel mondo tante persone passano la propria vita a capire cosa è giusto e cosa è sbagliato, cercando disperatamente di trovare il modo migliore di vivere, forse perchè hanno paura che sbagliare li renda in qualche modo cattivi, e, al contrario, fare la cosa giusta li renda buoni, o magari perchè sono convinti di essere buoni e quindi devono fare la cosa giusta a tutti i costi (non riuscirebbero a "vivere con sè stessi" altrimenti). Be' se vogliamo seguire la strada per cui una persona che fa la cosa giusta è considerabile buona, come possiamo considerare una persona che ha commesso atrocità nel corso della sua vita, per poi compiere il gesto più giusto e buono dell'universo? Oppure, al contrario, una persona che ha sempre fatto del bene, aiutato le persone, fatto la scelta giusta, che commette un errore imperdonabile, il crimine peggiore della storia, come la consideriamo?
 
