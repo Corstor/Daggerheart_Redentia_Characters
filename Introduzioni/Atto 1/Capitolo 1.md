@@ -13,7 +13,7 @@ Ora, normalmente forse, neanche vi sareste fatti grossi problemi, è un cambio d
 
 - Le principesse sono bellissime
 - I volantini sono completamente diversi a livello estetico e di design, ma il contenuto è lo stesso se non per la nazione della principessa
-- Myron è la città più vicina ai confini del Sylvan, oltre Myron ci sono solo persone e comunità che abitano tra gli alberi (come per la famiglia di Solanum, la popolazione di Lyra, o la nonna di Cyllaros)
+- Myron è la città più vicina ai confini del Sylvan, oltre di essa ci sono solo persone e comunità che abitano tra gli alberi (come per la famiglia di Solanum, la popolazione di Lyra, o la nonna di Cyllaros)
 - Vi trovate in quella città perchè essendo in pattuglia per aiutare, o meglio, accompagnare Solanum nel suo lavoro, Myron è la città da cui passate per fare provviste o aggiornarvi sugli ultimi avventimenti
 - State andando al mercato perchè avete sentito di qualcuno che vende oggetti legati agli automi, non vi è chiaro se pezzi del loro corpo o qualcosa per compatterli.
 - Solanum lavora ancora come spia per Sylvan e in questo momento l'hanno assegnata al confine del Sylvan per trovare e cacciare eventuali automi che si dovessero ritrovare nel Limior, il tutto senza causare un'ondata di panico nella nazione.
