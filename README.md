@@ -2,12 +2,15 @@
 
 # [Connections](./Connections.md)
 
+# [Introduzioni](./Introduzioni/)
+
 # Redentia
 
 ## Indice
 
 - [Characters](#characters)
 - [Connections](#connections)
+- [Introduzioni](#introduzioni)
 - [Redentia](#redentia)
   - [Indice](#indice)
   - [Aeder](#aeder)
